@@ -43,7 +43,7 @@ For the generation of lyrics, *Uncanny Valley* fine-tuned a pretrained GPT-2 mod
 
 ## Technical Implementation
 
-![Image: Workflow Diagram](docs/images/flow_chart.jpg)
+<img src="docs/images/flow_chart.jpg" width=220>
 
 ### System Architecture
 
